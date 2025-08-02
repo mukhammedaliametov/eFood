@@ -6,12 +6,13 @@ import Button from "./Button";
 
 const Header = () => {
   const navItems = [
-    { name: "Home", link: "#" },
-    { name: "Service", link: "#" },
-    { name: "Top Clients", link: "#" },
-    { name: "Contact", link: "#" },
+    { name: "Home", link: "#home" },
+    { name: "Service", link: "#services" },
+    { name: "Top Clients", link: "#client" },
+    { name: "Contact", link: "#contact" },
   ];
   return (
+    <div className='sticky w-full top-0 bg-[#EFEFFD] z-997'>
       <div className="container flex justify-between items-center py-[30px]">
         <div>
           <a href="#">
@@ -38,6 +39,7 @@ const Header = () => {
           </div>
         </div>
       </div>
+    </div>
   );
 };
 

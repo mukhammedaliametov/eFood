@@ -3,14 +3,32 @@
 
 :root {
   font-family: "Rubik", sans-serif;
+background: #EFEFFD;
 }
 
-body {
-  backdrop-filter: blur(777px);
-background: linear-gradient(134deg, rgba(239, 239, 239, 0) 0%, rgba(239, 239, 239, 0.2) 100%);
+html{
+  scroll-behavior: smooth;
 }
 
-.container{
+.container {
   width: 1200px;
   margin: 0px auto;
+}
+
+.section-title {
+  font-weight: 500;
+  font-size: 36px;
+  text-transform: capitalize;
+  color: #363853;
+}
+
+.section-title span {
+  color: #ff7a50;
+}
+
+.subs_bg{
+  background-image: url('./assets/subs_content.png');
+  width: 100%;
+  background-position: center;
+  background-size: cover;
 }

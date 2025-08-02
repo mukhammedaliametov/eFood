@@ -6,10 +6,12 @@ import Time from "../assets/time.png";
 import SendShape from "../assets/send_shape.png";
 import Sandwich from "../assets/sandwich.png";
 import Button from "./Button";
+import Spinner from "./Spinner";
 
 const Hero = () => {
   return (
-    <div className="container pt-[80px]">
+    <div className="container pt-[80px]" id="home">
+      <Spinner />
       <div className="flex items-center justify-between">
         <div className="w-[500px]">
           <p className="capitalize text-[20px]/[150%] text-[#363853]">
